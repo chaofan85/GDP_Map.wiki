@@ -12,3 +12,5 @@ The map will show different colors to indicate different amounts of GDP.
 * jQuery
 * GDP Data: [The World Bank](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)
 
+## Wireframe
+![wireframe](https://github.com/chaofan85/GDP_Map/blob/master/docs/wireframe.png?raw=true)
