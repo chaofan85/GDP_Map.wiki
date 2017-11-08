@@ -23,3 +23,10 @@ This project will be implemented with the following technologies:
 In addition, there's a JSON file with the GDP data in this project.
 
 ### Implementation Timeline
+Day 1: Setup the world map in the `index` page and organize the data.
+
+Day 2: Render map with GDP data with only the data in the latest year.
+
+Day 3: Add slider to render the map to show the GDP in different years.
+
+Day 4: Do some styling and add country information
